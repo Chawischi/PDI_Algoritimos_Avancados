@@ -4,7 +4,6 @@
 
 Disciplina: Algoritmos Avançados  
 Aluno: Felipe Chawischi  
-Semestre: 2026/1
 
 ---
 
@@ -114,7 +113,7 @@ Aprender a identificar corretamente a complexidade de algoritmos simples e inter
 - Resolver pelo menos 10 exercícios relacionados ao tema  
 
 **Prazo:**  
-Até a metade do semestre.
+Até o final do semestre.
 
 ---
 
@@ -211,11 +210,12 @@ A comunicação clara é importante para explicar ideias, projetos e soluções 
 
 - Praticar organização de ideias  
 - Treinar explicação de conceitos em voz alta  
-- Ler conteúdos sobre comunicação e argumentação  
+- Ler conteúdos sobre comunicação e argumentação
+- Treinar a gesticulação dos músculos faciais 
 
 **Medição:**
 
-- Melhorar a clareza ao explicar conceitos técnicos e ideias.
+- Melhorar a clareza do fala para se expressar melhor.
 
 ---
 
